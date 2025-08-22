@@ -1,0 +1,5 @@
+{
+  "links_file": "links.txt",
+  "max_workers": 2,
+  "headless_mode": true
+}
