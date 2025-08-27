@@ -1,213 +1,232 @@
-# 🚀 Portable Optimized Web Scraper
+# 🌐 Web Scraper Pro v2.0
 
-A completely self-contained, optimized web scraping solution with modern GUI that can be easily deployed on any new PC as an executable.
+A professional, modular web scraping application with a modern GUI built in Python.
 
-## 📦 What's Included
+## ✨ Features
 
-This directory contains everything needed to set up and run the optimized web scraper on a new computer:
+### 🚀 Core Functionality
+- **Multi-threaded scraping** with configurable worker threads
+- **Advanced data extraction** with multiple selector strategies
+- **Retry mechanism** with configurable attempts
+- **Timeout handling** for robust operation
+- **Headless browser support** for background processing
 
-### Core Applications:
-- `simple_scraper_gui.py` - Modern GUI application (Recommended)
-- `portable_optimized_scraper.py` - Command-line scraper application
-- `setup_optimized_scraper.py` - Automated setup script
-- `requirements.txt` - Python dependencies (Python 3.7 compatible)
+### 🎨 Professional GUI
+- **Modern theme** with consistent styling
+- **Responsive layout** that adapts to window size
+- **Professional color scheme** with hover effects
+- **Intuitive controls** for easy operation
 
-### GUI Features:
-- **Modern Interface**: Clean, professional design with dark theme
-- **Excel Integration**: Load URLs from Excel, save results to Excel
-- **Real-time Progress**: Live progress bar and status updates
-- **One-click Operations**: Save results anywhere, open files instantly
-- **Settings Persistence**: Remembers your preferences
+### 📊 Data Management
+- **Real-time results table** with sorting and filtering
+- **Search functionality** across all data fields
+- **Status-based filtering** (Success, Error, Timeout, Failed)
+- **Advanced export options** with multiple Excel sheets
+- **Sample file creation** for easy setup
 
-### Deployment Tools:
-- `create_exe.py` - Create standalone executable
-- `make_exe.bat` - One-click EXE creation (Windows)
-- `setup_new_pc.bat` - Windows one-click setup
-- `test_portable_scraper.py` - Validation test suite
+### 🔧 Advanced Features
+- **Configuration management** with persistent settings
+- **Comprehensive logging** with file rotation
+- **Performance monitoring** with detailed metrics
+- **Error handling** with user-friendly messages
+- **Context menus** and keyboard shortcuts
 
-### Documentation:
-- `GUI_GUIDE.md` - Complete GUI usage guide
-- `SIMPLE_GUI_FEATURES.md` - New GUI features
-- `DEPLOYMENT_GUIDE.md` - EXE deployment instructions
-- `PORTABLE_SETUP_GUIDE.md` - Detailed setup instructions
-- `QUICK_START.md` - Quick start guide
-- `NEW_PC_SETUP_SUMMARY.md` - Setup summary
-
-## 🎯 Features
-
-### 🎨 Modern GUI Application:
-- **Beautiful Interface**: Dark theme with modern design
-- **Excel Integration**: Load URLs from Excel files, save results to Excel
-- **Real-time Progress**: Live progress bar with percentage completion
-- **Dual Action Buttons**: Save results + Open results with one click
-- **Smart UI**: Buttons enable/disable based on application state
-- **Status Updates**: Real-time status messages with emojis
-
-### ⚡ Performance Optimized:
-- **Low CPU/Memory**: Configurable concurrent Chrome instances (1-5)
-- **Batch Processing**: Efficient URL processing with memory management
-- **Automatic Log Rotation**: 2MB max file size, 2 backups
-- **Headless Mode**: Optional background operation
-- **ChromeDriver Management**: Automatic download and setup
-
-### 💾 File Management:
-- **Flexible Save Locations**: Save results anywhere on the system
-- **One-click File Opening**: Instant access to saved Excel files
-- **Excel Compatibility**: Works with .xlsx and .xls formats
-- **Auto-detection**: Automatically finds URL columns in Excel
-
-### 🚀 Deployment Ready:
-- **Standalone EXE**: Create completely portable executable
-- **No Installation**: Users just double-click to run
-- **Auto ChromeDriver**: Handles ChromeDriver automatically
-- **Portable**: Works on any Windows PC with Chrome installed
-
-## 🚀 Quick Start
-
-### Option 1: Use the GUI (Recommended)
-```bash
-# Run the modern GUI application
-python simple_scraper_gui.py
-
-# Or use the batch file (Windows)
-launch_simple_gui.bat
-```
-
-### Option 2: Create Executable for Deployment
-```bash
-# Create standalone EXE file
-python create_exe.py
-
-# Or use the batch file (Windows)
-make_exe.bat
-```
-
-### Option 3: Automated Setup
-```bash
-# Run the setup script
-python setup_optimized_scraper.py
-
-# Or use the batch file (Windows)
-setup_new_pc.bat
-```
-
-### Option 4: Manual Setup
-```bash
-# Install dependencies
-pip install -r requirements.txt
-
-# Add URLs to links.txt
-echo "https://example.com/page1" >> links.txt
-echo "https://example.com/page2" >> links.txt
-
-# Run the scraper
-python portable_optimized_scraper.py
-```
-
-## 📁 Directory Structure
+## 🏗️ Project Structure
 
 ```
-portable-optimized-scraper/
-├── 📋 Applications:
-│   ├── simple_scraper_gui.py       # Modern GUI (Recommended)
-│   ├── portable_optimized_scraper.py # CLI application
-│   ├── setup_optimized_scraper.py  # Automated setup
-│   ├── create_exe.py              # EXE creation tool
-│   
-├── 🚀 Launchers:
-│   ├── launch_simple_gui.bat      # Launch GUI (Windows)
-│   ├── make_exe.bat               # Create EXE (Windows)
-│   ├── setup_new_pc.bat           # Windows setup
-│   
-├── ✅ Testing:
-│   ├── test_portable_scraper.py   # Test suite
-│   ├── test_data_links.txt        # Test URLs
-│   
-├── 📚 Documentation:
-│   ├── GUI_GUIDE.md               # Complete GUI guide
-│   ├── SIMPLE_GUI_FEATURES.md     # New GUI features
-│   ├── DEPLOYMENT_GUIDE.md        # EXE deployment
-│   ├── PORTABLE_SETUP_GUIDE.md    # Detailed setup
-│   ├── QUICK_START.md             # Quick start
-│   ├── NEW_PC_SETUP_SUMMARY.md    # Setup summary
-│   └── README.md                  # This file
-│   
-└── ⚙️ Configuration:
-    ├── requirements.txt           # Dependencies
-    └── (Auto-generated folders: logs/, data/, dist/)
+Scraper-v2.0/
+├── src/                          # Source code
+│   ├── __init__.py              # Package initialization
+│   ├── core/                    # Core functionality
+│   │   ├── __init__.py
+│   │   ├── scraper.py          # Web scraping engine
+│   │   ├── data_processor.py   # Data handling utilities
+│   │   └── config_manager.py   # Configuration management
+│   ├── gui/                     # User interface
+│   │   ├── __init__.py
+│   │   ├── main_window.py      # Main application window
+│   │   ├── components/          # GUI components
+│   │   │   ├── __init__.py
+│   │   │   └── results_table.py # Results display table
+│   │   └── themes/              # GUI themes
+│   │       ├── __init__.py
+│   │       └── modern_theme.py  # Modern professional theme
+│   └── utils/                    # Utility functions
+│       ├── __init__.py
+│       ├── logger.py            # Advanced logging system
+│       └── helpers.py           # Helper functions
+├── data/                         # Data storage directory
+├── logs/                         # Log files directory
+├── config/                       # Configuration files
+│   └── settings.json            # Default settings
+├── requirements.txt              # Python dependencies
+├── main.py                      # Application entry point
+└── README.md                    # This file
 ```
 
-## ⚙️ Requirements
+## 🚀 Installation
 
-### For Python Execution:
-- **Python 3.7+** (download from python.org)
-- **Chrome Browser** (latest version)
-- **Internet Connection** (for initial setup)
+### Prerequisites
+- Python 3.8 or higher
+- Chrome browser installed
+- Internet connection for initial setup
 
-### For Executable Deployment:
-- **Windows PC** (7, 8, 10, or 11)
-- **Google Chrome** (must be installed)
-- **4GB RAM** minimum, 8GB recommended
-- **No Python required** for end users!
+### Setup Steps
 
-## 🔧 Troubleshooting
+1. **Clone or download** the project files
+2. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. **Run the application**:
+   ```bash
+   python main.py
+   ```
 
-### Common Issues:
+## 📖 Usage Guide
 
-**ChromeDriver Not Found:**
-- **Auto-fixed**: Application automatically downloads ChromeDriver
-- **Manual fix**: Install latest Google Chrome browser
+### 1. Getting Started
+- Launch the application
+- Click "📋 Create Sample File" to create a template Excel file
+- Fill in your URLs in the sample file
 
-**EXE Creation Fails:**
-```bash
-# Ensure PyInstaller is installed:
-pip install pyinstaller
+### 2. Configuration
+- **Input File**: Select your Excel/CSV file containing URLs
+- **Output File**: Choose where to save results
+- **Settings**: Configure scraping parameters
+  - Max Workers: Number of concurrent threads (1-10)
+  - Headless Mode: Run browser in background
+  - Timeout: Page load timeout in seconds
+  - Retry Attempts: Number of retries on failure
+
+### 3. Running Scraping
+- Click "🚀 Start Scraping" to begin
+- Monitor progress in real-time
+- View results in the professional table
+- Use search and filters to analyze data
+
+### 4. Exporting Results
+- **Basic Export**: Save results to Excel
+- **Advanced Export**: Create detailed report with multiple sheets
+- **Filtered Export**: Export only filtered/sorted data
+
+## 🎯 Key Improvements in v2.0
+
+### 🔧 Modular Architecture
+- **Separation of concerns** with dedicated modules
+- **Reusable components** for easy maintenance
+- **Clean interfaces** between modules
+- **Extensible design** for future enhancements
+
+### 🎨 Professional GUI
+- **Modern design language** with consistent styling
+- **Responsive layout** that works on different screen sizes
+- **Professional color scheme** with proper contrast
+- **Interactive elements** with hover effects and animations
+
+### 📊 Advanced Data Display
+- **Real-time table updates** during scraping
+- **Sortable columns** with visual indicators
+- **Advanced filtering** by status and search terms
+- **Context menus** for quick actions
+- **Keyboard shortcuts** for power users
+
+### 🚀 Performance Optimizations
+- **Multi-threading** for concurrent processing
+- **Memory management** with proper cleanup
+- **Efficient data structures** for large datasets
+- **Optimized browser options** for faster scraping
+
+### 📝 Enhanced Logging
+- **Structured logging** with multiple levels
+- **File rotation** to manage log sizes
+- **Performance metrics** for optimization
+- **Error tracking** with detailed context
+
+## ⚙️ Configuration
+
+### Settings File
+The application uses `config/settings.json` for configuration:
+
+```json
+{
+  "max_workers": 3,
+  "headless_mode": true,
+  "timeout": 10,
+  "retry_attempts": 3,
+  "chrome_options": [...],
+  "theme": "modern"
+}
 ```
 
-**GUI Not Starting:**
-- Ensure Python and tkinter are properly installed
-- Check system requirements
+### Environment Variables
+- `LOG_LEVEL`: Set logging level (DEBUG, INFO, WARNING, ERROR)
+- `CONFIG_PATH`: Custom configuration file path
 
-### Getting Help:
-- Check `logs/simple_scraper.log` for detailed errors
-- Read `GUI_GUIDE.md` for GUI instructions
-- Read `DEPLOYMENT_GUIDE.md` for EXE deployment
-- Test with `python test_portable_scraper.py`
+## 🐛 Troubleshooting
 
-## 📊 Performance
+### Common Issues
 
-### GUI Application:
-- **Memory Usage**: ~50-100MB for GUI + ~200MB per Chrome instance
-- **CPU Usage**: Minimal (configurable 1-5 workers)
-- **Processing Speed**: ~5-20 URLs per minute
-- **Response Time**: Instant UI updates
+1. **Chrome Driver Issues**
+   - Ensure Chrome browser is installed
+   - Check internet connection for driver download
+   - Verify Chrome version compatibility
 
-### Executable Version:
-- **First Run**: 10-30 seconds (ChromeDriver setup)
-- **Subsequent Runs**: Instant startup
-- **File Size**: ~20-50MB standalone EXE
-- **Portability**: Works on any Windows PC with Chrome
+2. **Memory Issues**
+   - Reduce max_workers for large datasets
+   - Enable headless mode
+   - Close other applications
 
-## 🎉 Ready to Use & Deploy
+3. **Timeout Errors**
+   - Increase timeout value in settings
+   - Check internet connection
+   - Verify target websites are accessible
 
-The portable optimized scraper is now available as both a Python application and a standalone executable! 
+### Log Files
+- Check `logs/scraper_gui.log` for application logs
+- Check `logs/scraper_gui_errors.log` for error details
 
-### For Developers:
-- Use the modern GUI: `python simple_scraper_gui.py`
-- Customize and extend the code as needed
+## 🔒 Security Features
 
-### For End Users:
-- Create executable: `python create_exe.py`
-- Distribute the EXE file - no installation required!
-- Users just double-click and start scraping
+- **Input validation** for file paths and URLs
+- **Safe file operations** with proper error handling
+- **Configuration validation** to prevent invalid settings
+- **Log sanitization** to prevent sensitive data exposure
 
-### Key Benefits:
-- **No Python Required** for end users
-- **Completely Portable** - works on any Windows PC
-- **Professional GUI** with Excel integration
-- **One-click Operations** for ease of use
+## 🚧 Development
 
-For detailed instructions, see:
-- `GUI_GUIDE.md` - Using the graphical interface
-- `DEPLOYMENT_GUIDE.md` - Creating and deploying executables
-- `PORTABLE_SETUP_GUIDE.md` - Complete setup instructions
+### Adding New Features
+1. Follow the modular structure
+2. Add proper error handling
+3. Include comprehensive logging
+4. Update documentation
+
+### Testing
+- Test with various file formats
+- Verify error handling scenarios
+- Check performance with large datasets
+- Validate export functionality
+
+## 📄 License
+
+This project is created by Anurag Maurya for educational and professional use.
+
+## 🤝 Contributing
+
+Contributions are welcome! Please:
+1. Follow the existing code style
+2. Add proper documentation
+3. Include error handling
+4. Test thoroughly
+
+## 📞 Support
+
+For issues and questions:
+1. Check the troubleshooting section
+2. Review log files for errors
+3. Verify configuration settings
+4. Test with sample data
+
+---
+
+**Web Scraper Pro v2.0** - Professional web scraping made simple and beautiful! 🚀

@@ -1,0 +1,24 @@
+{
+  "max_workers": 3,
+  "headless_mode": true,
+  "output_file": "Scraping_Results_",
+  "timeout": 10,
+  "retry_attempts": 1,
+  "debug_mode": false,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "chrome_options": [
+    "--no-sandbox",
+    "--disable-dev-shm-usage",
+    "--disable-gpu",
+    "--window-size=1024,768",
+    "--disable-blink-features=AutomationControlled",
+    "--disable-extensions",
+    "--disable-plugins",
+    "--disable-images",
+    "--disable-css",
+    "--disable-animations"
+  ],
+  "theme": "modern",
+  "auto_save": true,
+  "log_level": "INFO"
+}

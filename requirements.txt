@@ -1,5 +1,10 @@
-# Python 3.7 compatible dependencies for portable optimized scraper
-selenium==4.1.3
-pandas==1.3.5
+# Python 3.8+ compatible dependencies for optimized modular scraper
+selenium==4.15.2
+pandas==2.1.4
 webdriver-manager==4.0.1
 openpyxl==3.1.2
+ttkthemes==3.2.2
+Pillow==10.1.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
